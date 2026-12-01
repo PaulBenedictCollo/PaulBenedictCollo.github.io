@@ -1,7 +1,7 @@
 /* General Styles */
 body {
     font-family: Arial, sans-serif;
-    background: url('../TSA_4/assets/main\ page\ bg\ img.jpg') no-repeat center center/cover;
+    background: url('assets/main\ page\ bg\ img.jpg') no-repeat center center/cover;
     margin: 0;
     padding: 0;
     display: flex;
